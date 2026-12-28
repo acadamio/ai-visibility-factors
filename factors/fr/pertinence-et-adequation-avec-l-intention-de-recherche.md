@@ -13,14 +13,14 @@ influences:
 proof: High
 consensus: Strong
 status: Published
-last_reviewed: 2026-10-20
+last_reviewed: 2026-12-28
 ---
 
 ## De quoi s’agit-il ?
 
 La pertinence désigne l'adéquation sémantique entre le contenu d'une page et les questions ou requêtes auxquelles un système d'IA doit répondre. L'adéquation avec l'intention va plus loin : elle indique si la page satisfait ce que l'utilisateur cherche à accomplir, par exemple comprendre un concept, comparer des options, résoudre un problème ou prendre une décision d'achat.
 
-Les systèmes d'IA peuvent reformuler la question initiale en une ou plusieurs requêtes ou sous-requêtes avant de rechercher des sources. Une page n'a pas besoin de reprendre les mots exacts de l'utilisateur si son titre et son contenu traitent clairement du sujet et de l'intention sous-jacents.
+Les systèmes d'IA peuvent reformuler la question initiale en une ou plusieurs requêtes ou sous-requêtes avant de rechercher des sources, en tenant éventuellement compte du contexte de la conversation et de la localisation. Une page n'a pas besoin de reprendre les mots exacts de l'utilisateur si son titre et son contenu traitent clairement du sujet et de l'intention sous-jacents.
 
 ## Détails de l’impact
 
@@ -32,13 +32,13 @@ La pertinence dépend de la requête. Même pertinente, une page peut ne pas êt
 
 ## Détails des preuves et du consensus
 
-**Preuve : Élevée. Consensus : Fort.** La documentation des moteurs de recherche place régulièrement la pertinence et la satisfaction de l'intention utilisateur au cœur de la récupération. Google décrit explicitement la compréhension de la pertinence sans correspondance exacte de mots clés, tandis que Bing relie un contenu ciblé et adapté à l'intention à l'ancrage des réponses dans des sources. [Guide d'optimisation pour les fonctionnalités d'IA de Google](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=fr) et [Consignes Bing aux webmasters](https://www.bing.com/webmasters/help/bing-webmaster-guidelines-30fba23a).
+**Preuve : Élevée. Consensus : Fort.** La documentation des moteurs de recherche place régulièrement la pertinence et la satisfaction de l'intention utilisateur au cœur de la récupération. Google décrit explicitement la compréhension de la pertinence sans correspondance exacte de mots clés, tandis que Bing relie un contenu ciblé et adapté à l'intention à l'ancrage des réponses dans des sources. [Guide d'optimisation pour les fonctionnalités d'IA de Google](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=fr) et [Consignes Bing aux webmasters](https://www.bing.com/webmasters/help/bing-webmaster-guidelines-30fba23a). OpenAI confirme également que la pertinence et l'intention de l'utilisateur influencent le classement des résultats de recherche dans ChatGPT. [Documentation d'OpenAI sur le classement des résultats](https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization).
 
 Des recherches empiriques récentes apportent des éléments directs sur plusieurs moteurs de réponse IA, mais l'étude de Chen et Koudas est actuellement une **prépublication (preprint)**. Ses observations sur la pertinence ne prouvent pas qu'une modification de page cause une hausse des citations. Le niveau de preuve élevé concerne le principe général de pertinence, pas une recette d'optimisation démontrée. Les éléments disponibles soutiennent la pertinence sémantique et l'adéquation avec l'intention, pas la densité de mots clés ou la reprise d'expressions exactes. Aucun seuil universel de similarité ni aucune formule de rédaction n'ont été démontrés. [Chen et Koudas](https://arxiv.org/abs/2610.15033).
 
 ## Recommandation
 
-Identifiez les principales questions et intentions auxquelles chaque page doit répondre, ainsi que les questions connexes et les reformulations plausibles pour la recherche de sources. Rendez son sujet et son objectif clairs dans le titre, les premiers paragraphes, les intertitres et les sections pertinentes. Couvrez naturellement la terminologie, les entités, les comparaisons et les critères de décision nécessaires pour répondre à ces questions. Évitez de répéter mécaniquement des prompts ou des mots clés. Séparez les intentions sensiblement différentes lorsque leur combinaison diluerait le sujet ; ne créez pas de quasi-doublons pour de petites variantes de requête. Si utile, testez des questions représentatives dans plusieurs systèmes d'IA, en considérant les résultats comme des observations plutôt que des garanties.
+Identifiez les principales questions et intentions auxquelles chaque page doit répondre, ainsi que les questions connexes et les reformulations plausibles pour la recherche de sources. Rendez son sujet et son objectif clairs dans le titre, les premiers paragraphes, les intertitres et les sections pertinentes. Couvrez naturellement la terminologie, les entités, les comparaisons et les critères de décision nécessaires pour répondre à ces questions. Précisez la portée géographique lorsque c'est pertinent. Évitez de répéter mécaniquement des prompts ou des mots clés. Séparez les intentions sensiblement différentes lorsque leur combinaison diluerait le sujet ; ne créez pas de quasi-doublons pour de petites variantes de requête. Si utile, testez des questions représentatives dans plusieurs systèmes d'IA, en considérant les résultats comme des observations plutôt que des garanties.
 
 ## Plateformes IA
 
@@ -46,7 +46,7 @@ Identifiez les principales questions et intentions auxquelles chaque page doit r
 
 **Bing et Copilot** connectent explicitement un contenu ciblé et satisfaisant avec la qualité grounding. [Consignes Bing aux webmasters](https://www.bing.com/webmasters/help/bing-webmaster-guidelines-30fba23a)
 
-**ChatGPT** propose des liens vers des sources Web pertinentes, mais ne publie aucune formule fixe pour l'alignement des intentions. Sur toutes les plateformes, évaluez la même page par rapport à plusieurs questions représentatives ; une citation pour une seule intention ne prouve pas une large visibilité. [FAQ des éditeurs d'OpenAI](https://help.openai.com/fr-fr/articles/12627856-publishers-and-developers-faq)
+**ChatGPT** peut tenir compte du contexte de la conversation, de la localisation et, si elle est activée, de la mémoire pour formuler ses requêtes. Aucune formule fixe de classement n'est publiée. [Documentation d'OpenAI sur le classement des résultats](https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization). Sur toutes les plateformes, évaluez la même page par rapport à plusieurs questions représentatives ; une citation pour une seule intention ne prouve pas une large visibilité. [FAQ des éditeurs d'OpenAI](https://help.openai.com/fr-fr/articles/12627856-publishers-and-developers-faq)
 
 **Claude :** Anthropic décrit la génération de requêtes ciblées et l'affinement des recherches ultérieures à l'aide des résultats antérieurs. Une implication pratique est d’évaluer la pertinence par rapport à la tâche spécifique, plutôt que de supposer que la formulation originale de l’utilisateur est la seule requête utilisée. Aucune formule de mot clé fixe n'est fournie. [Explication de l'API de recherche Web d’Anthropic](https://claude.com/blog/web-search-api).
 
@@ -57,8 +57,8 @@ Identifiez les principales questions et intentions auxquelles chaque page doit r
 ## Instructions d’audit
 
 1. Identifiez le sujet principal, le public cible et l'intention principale de la page.
-2. Rédigez 3 à 5 questions utilisateur représentatives couvrant cette intention et des variantes proches.
+2. Rédigez 3 à 5 questions utilisateur représentatives couvrant cette intention et des variantes proches, y compris le contexte géographique si pertinent.
 3. Pour chaque question, identifiez des requêtes connexes ou reformulées qu'un système d'IA pourrait utiliser pour trouver des sources. Traitez-les comme des hypothèses sauf observation directe.
 4. Vérifiez que le titre, les premiers paragraphes, les intertitres et les sections pertinentes couvrent clairement ces concepts et intentions. Ne jugez pas une page insuffisante parce qu'elle ne reprend pas les mots exacts d'une requête générée.
 5. Relevez les termes, entités, comparaisons, faits ou critères de décision manquants qui pourraient limiter la pertinence pour la récupération ou la complétude de la réponse.
-6. Si vous testez des systèmes d'IA, consignez le système, la date, la question et les observations de récupération/citation séparément de l'évaluation statique du contenu. Distinguez les citations visibles des preuves de récupération : une page non citée peut avoir été récupérée.
+6. Si vous testez des systèmes d'IA, consignez le système, la date, la question, les paramètres de personnalisation pertinents et les observations de récupération/citation séparément de l'évaluation statique du contenu. Distinguez les citations visibles des preuves de récupération : une page non citée peut avoir été récupérée.
